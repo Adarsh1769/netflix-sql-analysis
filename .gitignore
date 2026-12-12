@@ -1,0 +1,23 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment & credentials
+.env
+.env.*
+*.pgpass
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# Raw download archive
+archive/
+archive.zip
