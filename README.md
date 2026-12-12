@@ -413,4 +413,4 @@ This project is part of my data analytics portfolio, showcasing practical Postgr
 - **Name:** Adarsh Patil
 - **GitHub:** [github.com/Adarsh1769](https://github.com/Adarsh1769)
 - **Email:** [adarshspatil777@gmail.com](mailto:adarshspatil777@gmail.com)
-- **LinkedIn:** [linkedin.com/in/your-profile](https://www.linkedin.com/in/your-profile)
+ 
